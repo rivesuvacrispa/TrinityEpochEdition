@@ -436,29 +436,25 @@ void Spell::EffectSchoolDMG()
                     //         aura = *i;                      // remember but wait possible Immolate as primary priority
                     // }
 
-                    // // found Immolate or Shadowflame
+                    // found Immolate or Shadowflame
                     // if (aura)
                     // {
-                    //     // Calculate damage of Immolate/Shadowflame tick
-                    //     int32 pdamage = aura->GetAmount();
-                    //     pdamage = unitTarget->SpellDamageBonusTaken(unitCaster, aura->GetSpellInfo(), pdamage, DOT);
+                        // Calculate damage of Immolate/Shadowflame tick
+                        // int32 pdamage = aura->GetAmount();
 
-                    //     // And multiply by amount of ticks to get damage potential
-                    //     pdamage *= aura->GetSpellInfo()->GetMaxTicks();
+                        // And multiply by amount of ticks to get damage potential
+                        // pdamage *= aura->GetSpellInfo()->GetMaxTicks
+                        // int32 pct_dir = unitCaster->CalculateSpellDamage(m_spellInfo->GetEffect(EFFECT_1));
+                        // damage += CalculatePct(pdamage, pct_di
+                        // int32 pct_dot = unitCaster->CalculateSpellDamage(m_spellInfo->GetEffect(EFFECT_2));
+                        // int32 const dotBasePoints = CalculatePct(pdamage, pct_do
+                        // ASSERT(m_spellInfo->GetMaxTicks() > 0);
+                        // m_spellValue->EffectBasePoints[EFFECT_1] = dotBasePoints / m_spellInfo->GetMaxTicks();
 
-                    //     int32 pct_dir = unitCaster->CalculateSpellDamage(m_spellInfo->GetEffect(EFFECT_1));
-                    //     damage += CalculatePct(pdamage, pct_dir);
-
-                    //     int32 pct_dot = unitCaster->CalculateSpellDamage(m_spellInfo->GetEffect(EFFECT_2));
-                    //     int32 const dotBasePoints = CalculatePct(pdamage, pct_dot);
-
-                    //     ASSERT(m_spellInfo->GetMaxTicks() > 0);
-                    //     m_spellValue->EffectBasePoints[EFFECT_1] = dotBasePoints / m_spellInfo->GetMaxTicks();
-
-                    //     apply_direct_bonus = false;
-                    //     // Glyph of Conflagrate
-                    //     if (!unitCaster->HasAura(56235))
-                    //         unitTarget->RemoveAurasDueToSpell(aura->GetId(), unitCaster->GetGUID());
+                        // apply_direct_bonus = false;
+                        // Glyph of Conflagrate
+                        // if (!unitCaster->HasAura(56235))
+                        //    unitTarget->RemoveAurasDueToSpell(aura->GetId(), unitCaster->GetGUID());
 
                     //     break;
                     // }
