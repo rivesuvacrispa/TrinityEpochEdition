@@ -94,9 +94,8 @@ int main(int argc, char** argv)
     signal(SIGABRT, &Trinity::AbortHandler);
 
     Trinity::VerifyOsVersion();
-
     Trinity::Locale::Init();
-
+    
     auto configFile = fs::absolute(_TRINITY_REALM_CONFIG);
     auto configDir  = fs::absolute(_TRINITY_REALM_CONFIG_DIR);
     std::string winServiceAction;

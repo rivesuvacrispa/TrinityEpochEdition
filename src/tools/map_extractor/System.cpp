@@ -1143,9 +1143,8 @@ inline void CloseMPQFiles()
 int main(int argc, char * arg[])
 {
     Trinity::VerifyOsVersion();
-
     Trinity::Locale::Init();
-
+  
     Trinity::Banner::Show("Map & DBC Extractor", [](char const* text) { printf("%s\n", text); }, nullptr);
 
     HandleArgs(argc, arg);

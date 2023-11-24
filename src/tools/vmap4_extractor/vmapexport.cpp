@@ -444,9 +444,7 @@ inline bool ends_with(std::string const& value, std::string const& ending)
 int main(int argc, char ** argv)
 {
     Trinity::VerifyOsVersion();
-
     Trinity::Locale::Init();
-
     Trinity::Banner::Show("VMAP data extractor", [](char const* text) { printf("%s\n", text); }, nullptr);
 
     bool success = true;
