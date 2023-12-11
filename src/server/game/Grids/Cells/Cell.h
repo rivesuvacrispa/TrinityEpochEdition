@@ -86,12 +86,11 @@ struct Cell
     {
         struct
         {
-            unsigned grid_x : 8;
-            unsigned grid_y : 8;
-            unsigned cell_x : 8;
-            unsigned cell_y : 8;
-            unsigned nocreate : 8;
-            unsigned reserved : 24;
+            uint8 grid_x;
+            uint8 grid_y;
+            uint8 cell_x;
+            uint8 cell_y;
+            uint8 nocreate;
         } Part;
         uint64 All;
     } data;
