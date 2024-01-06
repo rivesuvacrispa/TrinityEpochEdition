@@ -1402,7 +1402,7 @@ void Player::Update(uint32 p_time)
     if (IsHasDelayedTeleport())
         TeleportTo(m_teleport_dest, m_teleport_options);
 
-    // For now, do this at the end of the update 
+    // For now, do this at the end of the update
     uint32 scaledPeriod = GetMap()->GetVisibilityNotifyPeriod();
     uint32 currentTime = GameTime::GetGameTimeMS();
     uint32 currentOffset = currentTime % scaledPeriod;
