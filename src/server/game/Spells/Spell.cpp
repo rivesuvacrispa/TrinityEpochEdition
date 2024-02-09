@@ -7417,7 +7417,7 @@ void Spell::Delayed() // only called in DealDamage()
     /** @epoch-start */
     int32 resistChance = 100;                                // must be initialized to 100 for percent modifiers
     playerCaster->ApplySpellMod(m_spellInfo->Id, SPELLMOD_NOT_LOSE_CASTING_TIME, resistChance, this);
-    resistChance += playerCaster->GetTotalAuraModifier(SPELL_AURA_REDUCE_PUSHBACK) - 100;    
+    resistChance += playerCaster->GetTotalAuraModifier(SPELL_AURA_REDUCE_PUSHBACK) - 100;
     if (roll_chance_i(resistChance))
         return;
 
